@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05080f"/>
+      <stop offset="50%" stop-color="#0b172a"/>
+      <stop offset="82%" stop-color="#0f2b46"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="52%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080c12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#080c12" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Stars -->
+  <g fill="#e2e8f0" opacity="0.55">
+    <circle cx="140" cy="110" r="1.3"/><circle cx="290" cy="75" r="1"/><circle cx="460" cy="140" r="1.5"/>
+    <circle cx="670" cy="95" r="1.1"/><circle cx="840" cy="130" r="1.6"/><circle cx="1020" cy="80" r="1.2"/>
+    <circle cx="930" cy="210" r="1"/><circle cx="210" cy="230" r="1.1"/><circle cx="560" cy="190" r="0.9"/>
+  </g>
+  <!-- Distant Foothills -->
+  <path d="M0 540 L120 510 L260 525 L390 488 L540 505 L680 475 L820 500 L970 480 L1100 508 L1200 495 L1200 750 L0 750 Z" fill="#0d1b2e" opacity="0.9"/>
+  <!-- Everest & Lhotse & Makalu Silhouettes -->
+  <path d="M0 560 L180 545 L330 490 L410 515 L535 320 L578 368 L625 342 L710 475 L830 378 L895 455 L1040 520 L1200 545 L1200 750 L0 750 Z" fill="url(#ridge)"/>
+  <!-- Crisp Snow Ridge Highlights -->
+  <path d="M535 320 L510 385 L540 410 L578 368 L625 342 L652 395" fill="none" stroke="#bae6fd" stroke-width="2.2" opacity="0.85"/>
+  <path d="M830 378 L805 425 L848 440 L895 455" fill="none" stroke="#7dd3fc" stroke-width="1.8" opacity="0.7"/>
+  <!-- Misty Bengal Plain Foreground -->
+  <path d="M0 595 Q300 570 600 595 T1200 585 L1200 750 L0 750 Z" fill="#080c12"/>
+  <line x1="0" y1="548" x2="1200" y2="548" stroke="#38bdf8" stroke-opacity="0.22" stroke-dasharray="6 8"/>
+</svg>

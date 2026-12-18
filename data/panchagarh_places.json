@@ -1,0 +1,194 @@
+[
+  {
+    "name_bn": "বাংলাবান্ধা জিরো পয়েন্ট",
+    "name_en": "Banglabandha Zero Point",
+    "lat": 26.63316,
+    "lon": 88.4146,
+    "kind": "border_viewpoint",
+    "upazila": "তেঁতুলিয়া"
+  },
+  {
+    "name_bn": "তেঁতুলিয়া ডাকবাংলো ও সদর",
+    "name_en": "Tetulia Dakbangla & Town",
+    "lat": 26.49208,
+    "lon": 88.34331,
+    "kind": "viewpoint",
+    "upazila": "তেঁতুলিয়া"
+  },
+  {
+    "name_bn": "শালবাহান",
+    "name_en": "Shalbahan",
+    "lat": 26.52779,
+    "lon": 88.41286,
+    "kind": "local_place",
+    "upazila": "তেঁতুলিয়া"
+  },
+  {
+    "name_bn": "ভজনপুর",
+    "name_en": "Bhajanpur",
+    "lat": 26.46957,
+    "lon": 88.48245,
+    "kind": "local_place",
+    "upazila": "তেঁতুলিয়া"
+  },
+  {
+    "name_bn": "বুড়াবুড়ি",
+    "name_en": "Buraburi",
+    "lat": 26.50869,
+    "lon": 88.4545,
+    "kind": "local_place",
+    "upazila": "তেঁতুলিয়া"
+  },
+  {
+    "name_bn": "জগদল",
+    "name_en": "Jagdal",
+    "lat": 26.40942,
+    "lon": 88.55746,
+    "kind": "local_place",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "অমরখানা",
+    "name_en": "Amarkhana",
+    "lat": 26.43083,
+    "lon": 88.61033,
+    "kind": "local_place",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "ভিতরগড় (প্রাচীন দুর্গনগরী)",
+    "name_en": "Bhitargarh Heritage",
+    "lat": 26.44345,
+    "lon": 88.61268,
+    "kind": "landmark",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "পঞ্চগড় সদর শহর",
+    "name_en": "Panchagarh Sadar Town",
+    "lat": 26.32094,
+    "lon": 88.54711,
+    "kind": "town",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "হাফিজাবাদ",
+    "name_en": "Hafizabad",
+    "lat": 26.35009,
+    "lon": 88.58964,
+    "kind": "local_place",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "আটোয়ারী সদর",
+    "name_en": "Atwari Sadar",
+    "lat": 26.2394,
+    "lon": 88.40813,
+    "kind": "town",
+    "upazila": "আটোয়ারী"
+  },
+  {
+    "name_bn": "মির্জাপুর (আটোয়ারী)",
+    "name_en": "Mirzapur (Atwari)",
+    "lat": 26.2607,
+    "lon": 88.44994,
+    "kind": "local_place",
+    "upazila": "আটোয়ারী"
+  },
+  {
+    "name_bn": "বোদা পৌরসভা",
+    "name_en": "Boda Municipality",
+    "lat": 26.20072,
+    "lon": 88.55591,
+    "kind": "town",
+    "upazila": "বোদা"
+  },
+  {
+    "name_bn": "পাঁচপীর",
+    "name_en": "Panchpir",
+    "lat": 26.18498,
+    "lon": 88.56541,
+    "kind": "local_place",
+    "upazila": "বোদা"
+  },
+  {
+    "name_bn": "দেবীগঞ্জ সদর",
+    "name_en": "Debiganj Sadar",
+    "lat": 26.12136,
+    "lon": 88.75914,
+    "kind": "town",
+    "upazila": "দেবীগঞ্জ"
+  },
+  {
+    "name_bn": "চিলাহাটি (দেবীগঞ্জ)",
+    "name_en": "Chilahati (Debiganj)",
+    "lat": 26.25336,
+    "lon": 88.74571,
+    "kind": "local_place",
+    "upazila": "দেবীগঞ্জ"
+  },
+  {
+    "name_bn": "তিরনইহাট",
+    "name_en": "Tirnoihat",
+    "lat": 26.58494,
+    "lon": 88.3932,
+    "kind": "local_place",
+    "upazila": "তেঁতুলিয়া"
+  },
+  {
+    "name_bn": "চাকলাহাট",
+    "name_en": "Chaklahat",
+    "lat": 26.34217,
+    "lon": 88.68249,
+    "kind": "local_place",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "হাড়িভাসা",
+    "name_en": "Haribhasa",
+    "lat": 26.38017,
+    "lon": 88.64455,
+    "kind": "local_place",
+    "upazila": "পঞ্চগড় সদর"
+  },
+  {
+    "name_bn": "সাকোয়া",
+    "name_en": "Sakoa",
+    "lat": 26.17761,
+    "lon": 88.63667,
+    "kind": "local_place",
+    "upazila": "বোদা"
+  },
+  {
+    "name_bn": "ময়দানদিঘি",
+    "name_en": "Moydan Dighi",
+    "lat": 26.25376,
+    "lon": 88.55851,
+    "kind": "local_place",
+    "upazila": "বোদা"
+  },
+  {
+    "name_bn": "দণ্ডপাল",
+    "name_en": "Dandapal",
+    "lat": 26.08421,
+    "lon": 88.69523,
+    "kind": "local_place",
+    "upazila": "দেবীগঞ্জ"
+  },
+  {
+    "name_bn": "রাধানগর",
+    "name_en": "Radhanagar",
+    "lat": 26.21855,
+    "lon": 88.43301,
+    "kind": "local_place",
+    "upazila": "আটোয়ারী"
+  },
+  {
+    "name_bn": "তোড়িয়া",
+    "name_en": "Toria",
+    "lat": 26.26361,
+    "lon": 88.39179,
+    "kind": "local_place",
+    "upazila": "আটোয়ারী"
+  }
+]
